@@ -8,7 +8,7 @@ profile:
   align: right
   image: me.png
   image_circular: false # crops the image to make it circular
-  more_info: 
+  more_info:
     # <p>555 your office number</p>
     # <p>123 your address street</p>
     # <p>Your City, State 12345</p>
@@ -35,7 +35,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 
 Hi! I'm a second-year M.S. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/), advised by [Dr.Sehoon Ha](https://faculty.cc.gatech.edu/~sha9/). I also received my bachelor's degree in CS at Georgia Tech.
 
-I work at the crossroads of computer graphics and machine learning, studying how reinforcement learning can produce expressive and physically plausible motion behaviors in simulated characters. 
+I work at the crossroads of computer graphics and machine learning, studying how reinforcement learning can produce expressive and physically plausible motion behaviors in simulated characters.
 
 My current research focuses on bridging the gap between human and robotic motion through cross-embodiment generalization and on teaching agents to acquire whole-body dynamic manipulation skills from human demonstrations.
 
